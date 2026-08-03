@@ -1,0 +1,44 @@
+# Raw and downloaded datasets
+data/raw/
+*.csv
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and log files
+*.log
+*.tmp
+*.temp
+
+# Local environment and secret files
+.env
+.env.*
+*.key
+*.pem
+
+# Fabric or Power BI temporary exports
+*.bak
+*.zip
+
+# Keep repository documentation and evidence
+!dashboard/*.pdf
+!screenshots/*.png
+!notebooks/*.ipynb

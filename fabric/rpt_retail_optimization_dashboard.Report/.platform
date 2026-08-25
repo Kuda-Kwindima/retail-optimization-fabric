@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "rpt_retail_optimization_dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0e6c99d8-79ab-9359-4841-8fa9f8fa0311"
+  }
+}

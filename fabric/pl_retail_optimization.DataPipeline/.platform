@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "DataPipeline",
+    "displayName": "pl_retail_optimization"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4612ca03-386c-bacf-4991-24fe87662f68"
+  }
+}
